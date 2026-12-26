@@ -24,6 +24,8 @@
         <li><b>Fintech de pagos:</b> soy Backend Engineer en una empresa que opera en Latinoamérica. Desarrollo integraciones con proveedores de pago.</li>
         <li><a href="https://odscordoba.com"><b>ODS Córdoba</b></a><b>:</b> soy analista de datos y desarrolladora web. Trabajo en la plataforma que sigue los Objetivos de Desarrollo Sostenible en la ciudad de Córdoba.</li>
       </ul>
+      Siempre abierta a escuchar propuestas.
+      <br><br>
     </td>
     <td width="32%" align="center">
       <img src="assets/luna.webp" alt="Una luna girando" width="200">
