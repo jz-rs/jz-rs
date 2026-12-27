@@ -16,7 +16,9 @@
     <td>
       <br>
       <b>Ingeniera Informática</b> (Córdoba, Argentina)
-      <br><br>
+      <br>
+      <picture><source media="(max-width: 767px)" srcset="assets/vacio.png"><img align="right" src="assets/luna.webp" alt="Una luna girando" width="200"></picture>
+      <br>
       Diseño y desarrollo software de punta a punta, con foco en la calidad, la claridad y el impacto en el negocio.
       <br><br>
       <b>En qué trabajo hoy</b>
@@ -25,12 +27,7 @@
         <li><a href="https://odscordoba.com"><b>ODS Córdoba</b></a><b>:</b> soy analista de datos y desarrolladora web. Trabajo en la plataforma que sigue los Objetivos de Desarrollo Sostenible en la ciudad de Córdoba.</li>
       </ul>
       Siempre abierta a escuchar propuestas.
-      <br><br>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <img src="assets/luna.webp" alt="Una luna girando" width="160">
+      <p align="center"><picture><source media="(max-width: 767px)" srcset="assets/luna.webp"><img src="assets/vacio.png" alt="" width="160"></picture></p>
     </td>
   </tr>
 </table>
